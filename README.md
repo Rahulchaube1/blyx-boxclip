@@ -6,6 +6,9 @@ Clip a detection rectangle to the visible image. This Blyx library is part of th
 
 An out-of-frame detection can change IoU even when the visible pixels agree. Clip both boxes before evaluating their overlap. [OpenCV, rectangle coordinates](https://docs.opencv.org/4.x/d2/d44/classcv_1_1Rect__.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-boxclip](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-boxclip.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-boxclip)
+
 ## Install and run
 
 Install [Blyx 0.2.1](https://www.blyx-lang.space/download) with a Rust toolchain and host linker for native builds.
